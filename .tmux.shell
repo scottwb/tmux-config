@@ -1,0 +1,10 @@
+# tmux aliases
+alias tmn="tmux new -s "
+alias tma="tmux attach -t "
+alias tmls="tmux ls | sed 's/: \([0-9]*\) windows (created \(.*\))/|\1 windows|\2/' | column -t -s '|'"
+alias tmh="less ~/.tmux.cheatsheet.txt"
+
+# For emacs control chars that seem to work w/o this in zsh...but not when under tmux
+if [ -n "$ZSH_VERSION" ]; then
+  bindkey -e
+fi
